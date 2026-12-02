@@ -4,7 +4,7 @@
 
 **Repository:** ai-toolkit
 **Icon file:** .git-mgr/data/icon.svg
-**GitHub:** Not on GitHub
+**GitHub:** shainemeister/ai-toolkit
 
 Git Manager can show a custom icon for a **cloned** repository in **Open Repository** (Ctrl+O), in **Repository Center** / catalog details, and on **Repository Management**.
 
@@ -42,7 +42,7 @@ Copy this block into an AI assistant that can edit the open repository:
 ````text
 You design the mark for ai-toolkit.
 
-Before drawing, answer in one short line: what single silhouette means (describe the repository purpose) at 16px — let the repo’s purpose set metaphor, proportions, and accent character.
+Before drawing, answer in one short line: what single silhouette means AI agent governance continuity toolkit. This is a language-agnostic tool for AI, designed to keep repository consistency by giving an agent clear authority map and maintainability - regardless of which AI harness or model is used. at 16px — let the repo’s purpose set metaphor, proportions, and accent character.
 
 Then write only that SVG to .git-mgr/data/icon.svg (create dirs if needed; touch no other files):
 plain <svg viewBox="0 0 64 64"> — no xmlns or URL attributes, no external refs.
